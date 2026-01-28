@@ -263,7 +263,7 @@
                     <div class="thumbnail"><img src="assets/images/team/team-10.jpg" alt="Blog Images">
                     </div>
                     <div class="content">
-                        <h4 class="title">SABRINA KEREN MOUANDZA OUAMBA</h4>
+                        <h4 class="title">SABRINA MOUANDZA OUAMBA</h4>
                         <p class="designation">Co-Funder, Juriste</p>
                     </div>
                     <ul class="social-icon">
